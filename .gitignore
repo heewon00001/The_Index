@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+
+# 폰트 파일 (용량 큼 - 로컬에서 직접 넣기)
+*.ttf
+*.otf
+
+# 결과 이미지
+The Index.png
+
+# 유틸 스크립트 (배포 불필요)
+check_commands.py
+delete_commands.py
